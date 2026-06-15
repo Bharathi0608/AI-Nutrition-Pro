@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+
+[server]
+headless = false
+browserGatherUsageStats = false
+
+[browser]
+serverAddress = "localhost"
+serverPort = 8501
